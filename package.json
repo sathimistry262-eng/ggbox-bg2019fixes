@@ -1,0 +1,13 @@
+{
+  "name": "ggbox",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start": "vite --host 127.0.0.1 --port 7999 --strictPort"
+  },
+  "dependencies": {
+    "vite": "^6.0.0"
+  }
+}

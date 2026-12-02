@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BG2019 API Viewer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{background:#101827;color:white;font-family:Arial;text-align:center;padding:40px 15px}
+.panel{background:#1e293b;padding:25px;border-radius:14px;max-width:500px;margin:auto}
+button{padding:12px 22px;background:#38bdf8;border:0;border-radius:8px}
+pre{white-space:pre-wrap}
+</style>
+</head>
+<body>
+<h1>BG2019 API Viewer</h1>
+<div class="panel">
+<p>API: localhost:7999</p>
+<button onclick="checkAPI()">Check API</button>
+<pre id="result">Waiting...</pre>
+</div>
+<script>
+async function checkAPI(){
+const result=document.getElementById("result");
+result.textContent="Connecting...";
+try{
+const r=await fetch("http://127.0.0.1:7999/");
+result.textContent="HTTP "+r.status+"\n"+await r.text();
+}catch(e){result.textContent="Connection failed: "+e.message;}
+}
+</script>
+</body>
+</html>
