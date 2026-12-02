@@ -26,3 +26,4 @@ Games included (everything else was removed):
 ## Security notes
 - Change `tokenSecretKey` / `gameSecretKey` in `source/src/config/auth.json` and the DB / Redis password (`123456`) in `database.json` before exposing the server to a network.
 - `source/src/config/discord.json` still holds the Discord OAuth client secret. Rotate it if it was ever shared.
+# bg2019fixes
