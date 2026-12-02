@@ -1,0 +1,102 @@
+[
+  {
+    "userId": 1, "targetUserId": 1, "classes": 1, "team": 10, "regionId": 1001,
+    "manorId": 1002, "pioneer": true, "vip": 3, "sex": 1,
+    "faceId": 7, "hairId": 23, "topsId": 46, "pantsId": 50, "shoesId": 12,
+    "glassesId": 6, "scarfId": 10, "wingId": 12, "hatId": 1, "decoratehatId": 1,
+    "armId": 1, "tailId": 1, "extrawingId": 1, "footHaloId": 1,
+    "backEffectId": 0, "headEffectId": 1, "crownId": 4, "bagId": 3,
+    "skinColor": { "r": 226.0, "g": 135.0, "b": 52.0, "a": 0.0 },
+    "updateTimestamp": 0, "defaultIdle": 2
+  },
+  {
+    "userId": 16, "targetUserId": 16, "classes": 1, "team": 1, "regionId": 1001,
+    "manorId": 1, "pioneer": true, "vip": 1, "sex": 1,
+    "faceId": 0, "hairId": 2, "topsId": 1, "pantsId": 1, "shoesId": 1,
+    "glassesId": 1, "scarfId": 1, "wingId": 19, "hatId": 2, "decoratehatId": 1,
+    "armId": 0, "tailId": 1, "extrawingId": 1, "footHaloId": 1,
+    "backEffectId": 1, "headEffectId": 1, "crownId": 5, "bagId": 1,
+    "skinColor": { "r": 75.0, "g": 0.0, "b": 130.0, "a": 0.0 },
+    "updateTimestamp": 1, "defaultIdle": 1
+  },
+  {
+    "userId": 32, "targetUserId": 32, "classes": 1, "team": 2, "regionId": 1001,
+    "manorId": 1, "pioneer": true, "vip": 1, "sex": 1,
+    "faceId": 0, "hairId": 9, "topsId": 9, "pantsId": 9, "shoesId": 9,
+    "glassesId": 9, "scarfId": 9, "wingId": 9, "hatId": 9, "decoratehatId": 9,
+    "armId": 0, "tailId": 1, "extrawingId": 1, "footHaloId": 1,
+    "backEffectId": 1, "headEffectId": 1, "crownId": 5, "bagId": 1,
+    "skinColor": { "r": 75.0, "g": 0.0, "b": 130.0, "a": 0.0 },
+    "updateTimestamp": 1, "defaultIdle": 1
+  },
+  {
+    "userId": 48, "targetUserId": 48, "classes": 1, "team": 3, "regionId": 1001,
+    "manorId": 1004, "pioneer": true, "vip": 0, "sex": 1,
+    "faceId": 2, "hairId": 34, "topsId": 3002, "pantsId": 3002, "shoesId": 3002,
+    "glassesId": 1, "scarfId": 0, "wingId": 14, "hatId": 6, "decoratehatId": 0,
+    "armId": 0, "tailId": 0, "extrawingId": 0, "footHaloId": 0,
+    "backEffectId": 0, "headEffectId": 0, "crownId": 5, "bagId": 0,
+    "skinColor": { "r": 75.0, "g": 0.0, "b": 130.0, "a": 0.0 },
+    "updateTimestamp": 0, "defaultIdle": 0
+  },
+  {
+    "userId": 64, "targetUserId": 32, "classes": 1, "team": 4, "regionId": 1001,
+    "manorId": 1005, "pioneer": true, "vip": 3, "sex": 1,
+    "faceId": 22, "hairId": 1, "topsId": 1, "pantsId": 1, "shoesId": 1,
+    "glassesId": 0, "scarfId": 0, "wingId": 1, "hatId": 0, "decoratehatId": 0,
+    "armId": 0, "tailId": 0, "extrawingId": 0, "footHaloId": 0,
+    "backEffectId": 0, "headEffectId": 0, "crownId": 0, "bagId": 0,
+    "skinColor": { "r": 226.0, "g": 135.0, "b": 52.0, "a": 0.0 },
+    "updateTimestamp": 0, "defaultIdle": 0
+  },
+  {
+    "userId": 80, "targetUserId": 80, "classes": 1, "team": 1, "regionId": 1001,
+    "manorId": 1006, "pioneer": true, "vip": 1, "sex": 1,
+    "faceId": 5, "hairId": 5, "topsId": 5, "pantsId": 5, "shoesId": 5,
+    "glassesId": 0, "scarfId": 0, "wingId": 0, "hatId": 0, "decoratehatId": 0,
+    "armId": 0, "tailId": 0, "extrawingId": 0, "footHaloId": 0,
+    "backEffectId": 0, "headEffectId": 0, "crownId": 0, "bagId": 0,
+    "skinColor": { "r": 226.0, "g": 135.0, "b": 52.0, "a": 0.0 },
+    "updateTimestamp": 0, "defaultIdle": 0
+  },
+  {
+    "userId": 96, "targetUserId": 96, "classes": 1, "team": 2, "regionId": 1001,
+    "manorId": 1007, "pioneer": true, "vip": 2, "sex": 1,
+    "faceId": 6, "hairId": 6, "topsId": 2, "pantsId": 2, "shoesId": 2,
+    "glassesId": 2, "scarfId": 3, "wingId": 23, "hatId": 0, "decoratehatId": 0,
+    "armId": 0, "tailId": 0, "extrawingId": 0, "footHaloId": 0,
+    "backEffectId": 0, "headEffectId": 0, "crownId": 0, "bagId": 0,
+    "skinColor": { "r": 226.0, "g": 135.0, "b": 52.0, "a": 0.0 },
+    "updateTimestamp": 0, "defaultIdle": 0
+  },
+  {
+    "userId": 112, "targetUserId": 112, "classes": 1, "team": 3, "regionId": 1001,
+    "manorId": 1008, "pioneer": true, "vip": 3, "sex": 2,
+    "faceId": 5, "hairId": 5, "topsId": 5, "pantsId": 5, "shoesId": 5,
+    "glassesId": 0, "scarfId": 0, "wingId": 0, "hatId": 0, "decoratehatId": 0,
+    "armId": 0, "tailId": 0, "extrawingId": 0, "footHaloId": 0,
+    "backEffectId": 0, "headEffectId": 0, "crownId": 0, "bagId": 0,
+    "skinColor": { "r": 226.0, "g": 135.0, "b": 52.0, "a": 0.0 },
+    "updateTimestamp": 0, "defaultIdle": 0
+  },
+  {
+    "userId": 128, "targetUserId": 128, "classes": 1, "team": 4, "regionId": 1001,
+    "manorId": 1009, "pioneer": true, "vip": 4, "sex": 2,
+    "faceId": 25, "hairId": 10, "topsId": 39, "pantsId": 62, "shoesId": 7,
+    "glassesId": 0, "scarfId": 0, "wingId": 13, "hatId": 2, "decoratehatId": 0,
+    "armId": 0, "tailId": 0, "extrawingId": 0, "footHaloId": 0,
+    "backEffectId": 0, "headEffectId": 0, "crownId": 0, "bagId": 0,
+    "skinColor": { "r": 226.0, "g": 135.0, "b": 52.0, "a": 0.0 },
+    "updateTimestamp": 0, "defaultIdle": 0
+  },
+  {
+    "userId": 144, "targetUserId": 144, "classes": 1, "team": 1, "regionId": 1001,
+    "manorId": 1010, "pioneer": true, "vip": 0, "sex": 1,
+    "faceId": 2, "hairId": 2, "topsId": 2, "pantsId": 2, "shoesId": 2,
+    "glassesId": 0, "scarfId": 0, "wingId": 0, "hatId": 0, "decoratehatId": 0,
+    "armId": 0, "tailId": 0, "extrawingId": 0, "footHaloId": 0,
+    "backEffectId": 0, "headEffectId": 0, "crownId": 0, "bagId": 0,
+    "skinColor": { "r": 226.0, "g": 135.0, "b": 52.0, "a": 0.0 },
+    "updateTimestamp": 0, "defaultIdle": 0
+  }
+]

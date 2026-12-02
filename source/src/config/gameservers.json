@@ -1,0 +1,32 @@
+{
+    "_comment": "gameId -> GameServer port and map archive (static/files/games/map/<map>.zip). 'server' is the runserverN.sh number in server/.",
+    "host": "",
+    "signature": "365adc7329a528dc44f19eb25e453d81bf8c87ea",
+    "timestamp": 10,
+    "games": {
+        "g1014": {
+            "name": "Jail Break",
+            "port": 19130,
+            "map": "m1014",
+            "server": 0
+        },
+        "g1008_4": {
+            "name": "Bed Wars (4)",
+            "port": 19131,
+            "map": "m1008_4",
+            "server": 1
+        },
+        "g1008": {
+            "name": "Bed Wars",
+            "port": 19132,
+            "map": "m1008_3",
+            "server": 2
+        },
+        "g1001": {
+            "name": "Survival Game",
+            "port": 19133,
+            "map": "m1001",
+            "server": 3
+        }
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "apiPort": 7999,
+    "baseHost": "http://10.10.0.2",
+    "cdnHost": "http://10.10.0.2:3888",
+    "dispHost": "http://10.10.0.2:7500"
+}

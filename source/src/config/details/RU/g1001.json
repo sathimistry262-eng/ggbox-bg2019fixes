@@ -1,0 +1,28 @@
+{
+  "name": "Survival Game",
+  "desc": "Голодные Игры: Это игра, похожая на фильм . Каждый игрок появляется на своём пьедестале и целью игры является остаться последним живым игроком. Игра поддерживает до 24 игрока одновременно. Для того чтобы выжить, вам нужно убивать игроков оружием и стать последним игроком - победителем.",
+  "pic": "http://__HOST__/static/images/game/game-icons/g1001.png",
+  "banner": [
+    "http://__HOST__/static/images/game/game-banners/g1001.png"
+  ],
+  "bnr": "",
+  "author": {
+    "headPic": "http://__HOST__/static/images/q/sandboxol.png",
+    "isAddFriend": 0,
+    "isLast": true,
+    "isTeam": 0,
+    "nickName": "SandBoxOL",
+    "teamId": 0,
+    "userId": 0
+  },
+  "tags": [
+    "PvP",
+    "Экшен"
+  ],
+  "shop": 0,
+  "rank": 0,
+  "pay": 0,
+  "screenshot": [],
+  "eng": 0,
+  "party": 0
+}

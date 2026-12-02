@@ -1,0 +1,428 @@
+----------------------------------------------------------------------------------------------------
+LOG DATE: 10-09-2026 10:20:08 
+----------------------------------------------------------------------------------------------------
+(Main) 10:20:08 [DEBUG]: Loading charset encoding...
+(Main) 10:20:08 [DEBUG]: Charset encoding loaded success.
+(Main) 10:20:08 [INFO]: ArchiveFactory for archive type FileSystem registered.
+(Main) 10:20:08 [INFO]: ArchiveFactory for archive type Pak registered.
+(Main) 10:20:08 [INFO]: Creating resource group General.
+(Main) 10:20:08 [INFO]: Creating resource group Internal.
+(Main) 10:20:08 [INFO]: Added resource [./] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/LordCore/material] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/LordCore/shader] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/EditorTextures] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Actor] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/texture] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/boy] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/girl] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/gun] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/widget] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/merchant] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/zombie] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/vehicle] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1015] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1016] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1017] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1018] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1019] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1020] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1022] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1024] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1025] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1029] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1030] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1031] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1032_g1033] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1036] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1037_g1039] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/bag] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/bird] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/costume] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/bird_npc] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/egg] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/monster] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/display bone] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/hero costume] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/monstercoins] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/coins] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/bagpacks] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/fruit] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1041/neweggs] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Skins/g1042_g1045] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Effects] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Effects/Textures] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Effects/UI] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/GUI] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/GUI/imageset] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/GUI/imageset/chest_ui] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/GUI/UI] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Font] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Lang/Text] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Decorate] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/Blocks] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/64pixBlocks] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/colormap] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/environment] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/Items] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/misc] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/particle] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/models] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/entity] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/entity/chest] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/entity/zombie] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/throwable] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Added resource [Media/Textures/player] location of type FileSystem to resource group [General].
+(Main) 10:20:08 [INFO]: Not found engine config file [engine.json], use default engine config.
+(Main) 10:20:08 [INFO]: Thread Pool Startuped
+(Main) 10:20:08 [INFO]: Lord Engine initialised success.
+(Main) 10:20:08 [INFO]: Load GameTip EngineBaseDir: ./Media/Setting/GameTip
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1019.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1022.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1023.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1024.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1025.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1026.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1027.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1028.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1029.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1030.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1031.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1035.csv
+(Main) 10:20:08 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/gametip.csv
+(Main) 10:20:08 [INFO]: Load GameTip MapBaseDir: ./map/m1001/GameTip
+(M(Main) 10:20:08 [INFO]: Can not open  Bulletin  file ./map/m1008_3/dynamic/Bulletin.csv
+(Main) 10:20:08 [INFO]: Can not open Fruit  file ./map/m1008_3/dynamic/FruitsBloc(Main) 10:20:08 [INFO]: EntryThread started, id: 12648
+(Main)(Main) 10:20:08 [ERROR]: Item CONFLICT 246
+(Main) 10:20:08 [ERROR]: Item CONFLICT 247
+(Main) 10:20:08 [ERROR]: Item CONFLIC(Main)(Main) 10:20:08 [INFO]: using map dir:./map/m1008_3/
+(Main) 10:20:08 [INFO]: current engine version: 10039
+(Main) 10:20:08 [INFO]: ======RoomGameConfig begin=======
+(Main) 10:20:08 [INFO]: gameId=g1008, gameName=m1008_3, gameIp=127.0.0.1, serverPort=19132, monitorAddr=127.0.0.1:9902
+(Main) 10:20:08 [INFO]: gameType=, logDir=./logs, scriptDir=./Script/g1001_g1030/BedWar/src, mapDir=./map, maxPlayers=16, mapID=g1008
+(Main) 10:20:08 [INFO]: userConfig=, propAddr=http://127.0.0.1:7980, rankAddr=http://127.0.0.1:7980
+(Main) 10:20:08 [INFO]: rewardAddr=http://127.0.0.1:7980, secret=, propAddr=http://127.0.0.1:7980, isDebug=0, isChina=0
+(Main) 10:20:08 [INFO]: testScriptDir=./Script/g1001_g1030/BedWar/src
+(Main) 10:20:08 [INFO]: testScriptCommonDir=./Script/Common
+(Main) 10:20:08 [INFO]: ======RoomGameConfig end=======
+(Main) 10:20:08 [INFO]: ArchiveFactory for archive type Block register(Mai(Main) 10:20:08 [DEBUG]: ScriptMain.init
+(Main) 10:20:08 [DEBUG]: [AdminCommands] ready
+(Main) 10:20:08 [INFO]: script loadded on linux!!!!!!
+(Main) 10:20:08 [INFO]: using script dir:./Script/g1001_g1030/BedWar/src
+(Main) 10:20:08 [INFO]: RoomClient construct, begin to init AsyncClient with  host=127.0.0.1, port=9901
+(Main) 10:20:08 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:08 [DEBUG]: {["updateSessionNpc"] = nil,["updateActorNpcContent"] = nil,["playCloseup"] = nil,["setEntityHealth"] = nil,["__parent0"] = "World",["setCropsBlock"] = nil,["__newindex"] = nil,["setRailCarAddSpeed"] = nil,["setRailCarFrozen"] = nil,["setRailCarRecordRoute"] = nil,["changeRailCarDirection"] = nil,["createOrDestroyHouseFromSchematic"] = nil,["fireTNT"] = nil,["addAirDrop"] = nil,["setRailCarActor"] = nil,["startRailCarRun"] = nil,["setRailCarMaxSpeed"] = nil,["__gc"] = nil,["setRailCarCurSpeed"] = nil,["fillAreaByBlockIdAndMate"] = nil,["setCreatureHome"] = nil,["setFruitsBlock"] = nil,["killCreature"] = nil,["updateBirdDress"] = nil,["__index"] = nil,["addEntityBird"] = nil,["__name"] = "ServerWorld",["updateEntityBulletin"] = nil,["addEntityBulletin"] = nil,["setCreatureTeam"] = nil,["setEntitySelected"] = nil,["addCreature"] = nil,["updateBuildNpc"] = nil,["addCreatureWithName"] = nil,["isInChangeRecord"] = nil,["setRailCarName"] = nil,["addSimpleEffect"] = nil,["setRailSpeedInfo"] = nil,["changeCreatureAttackTarget"] = nil,["setBirdDress"] = nil,["addCreatureWithPlayer"] = nil,["addSkillEffect"] = nil,}
+(Main) 10:20:08 [INFO]: http get request:http://127.0.0.1:7980/activity/api/v1/inner/activity/games/settlement/rule?timestamp=583&nonce=583&signature=f2be218c281264a29216e8b753b350da2b5bbec1&gameId=g1008
+(Main) 10:20:08 [INFO]: begin to load anvil file ./map/m1008_4/r.3.-2.mca, size 5066752
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [0], set later size [1]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [1], set later size [2]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [2], set later size [3]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [3], set later size [4]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [0], set later size [1]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [1], set later size [2]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [2], set later size [3]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [3], set later size [4]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [4], set later size [4]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [4], set later size [5]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [5], set later size [6]
+(Main) 10:20:09 [INFO]: RoomManager::onUserAttr m_manorAttrInfoMap:  set before size [6], set later size [7]
+(Main) 10:20:09(Main) 10:20:09 [WARNING]: ===runtime=== m_serverWorld::tick->World::updateEntities slow, threshold 30 ms, cost 154 ms
+(Main) 10:20:09 [WARNING]: ===runtime=== m_serverWorld::tick slow, threshold 60 ms, cost 154 ms
+(Main) 10:20:09 [WARNING]: ===runtime=== Server::tick slow, frame time 154 ms
+(Main) 10:20:12 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:20:12 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:12 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:12 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:12 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:12 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:13 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:20:13 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:13 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:13 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:13 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:13 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:18 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:20:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:18 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:18 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:18 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:20:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:18 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:18 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:18 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:20:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:18 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:18 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:18 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:20:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:18 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:18 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:18 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:20:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:18 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:18 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:18 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:20:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:18 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:18 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:18 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:20:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:18 [IN(Main) 10:20:22 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:20:22 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:22 [INFO]: vcs::Helper::Socket::connect start, m_(Main) 10:20:23 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:20:23 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:23 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:23 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:23 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:23 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:23 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:20:23 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:23 [INFO]: vcs::Helper::Socket::connect start, m_sock(Main) 10:20:28 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:20:28 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:28 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:28 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:28 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:28 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:33 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:20:33 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:33 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:33 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:33 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:33 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:33 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:20:33 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:33 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:33 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:33 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:33 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:38 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:20:38 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:38 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:38 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:38 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:38 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12662
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:20:43 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 13 ms
+pid=12660
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12660
+rt=9901
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12656
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12656
+:26 [DEBUG]: PlayerManager:addPlayer(PlayerCount=1)
+(Main) 10:20:26 [INFO]: C2SPacketLogin end lua event, session id 1347557999, platform uid 64, name usssy, entityId 34
+(Main) 10:20:26 [WARNING]: ===runtime=== m_serverNetwork::logicTick slow, threshold 30 ms, cost 74 ms
+(Main) 10:20:26 [WARNING]: ===runtime=== Server::tick slow, frame time 74 ms
+(Main) 10:20:26 [INFO]: ClientPeer::sendLoginResult succ and sendUserIn to room, name[usssy] platform uid[64] entityID[34] rankID[1347557999] teamId[0] teamName[]
+(Main) 10:20:26 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=6, errno=32, msg=Broken pipe
+(Main) 10:20:26 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:26 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:26 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:26 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:26 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:26 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:26 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:26 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:26 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:26 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:26 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:26 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:27 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:27 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:28 [INFO]: C2SPacketClientReady---->UserId: 64 Ready
+(Main) 10:20:30 [INFO]: ScriptLog-------resetpos 50521a6f, 307.500000, 62.500000, 247.500000
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:chest
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [ERROR]: Error in TileEntity::createAndLoadEntity class name: minecraft:bed
+(Main) 10:20:30 [WARNING]: ===runtime=== m_asyncCall.realCall slow, threshold 20 ms, cost 388 ms
+(Main) 10:20:30 [WARNING]: ===runtime=== Server::tick slow, frame time 388 ms
+(Main) 10:20:31 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:20:31 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:31 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:31 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:31 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:31 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:31 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:31 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:31 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:31 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:31 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:31 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:31 [WARNING]: ===runtime=== m_serverWorld::tick->World::updateEntities slow, threshold 30 ms, cost 50 ms
+(Main) 10:20:33 [INFO]: C2SPacketLogout usssy logout
+(Main) 10:20:33 [INFO]: ClientPeer::logout, sessionId_1347557999_name_usssy, platform id=64
+(Main) 10:20:33 [DEBUG]: PlayerManager:subPlayer(PlayerCount=0)
+(Main) 10:20:33 [INFO]: sendResetGame 0
+(Main) 10:20:33 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=6, errno=32, msg=Broken pipe
+(Main) 10:20:33 [INFO]: game_status packet sent to room server status = 7
+(Main) 10:20:33 [INFO]: http post request:http://127.0.0.1:7980/game/api/v1/users/games/settlement/golds?timestamp=24946&nonce=24946&signature=6c08d2c87baf99443c19d53185ded1aee2139796&gameId=g1014&userId=64&golds=0
+(Main) 10:20:33 [INFO]: player usssy has destroyed
+(Main) 10:20:33 [INFO]: recv raknet message ID_DISCONNECTION_NOTIFICATION, sessionId=1347557999
+(Main) 10:20:33 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:33 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:33 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:33 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:33 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:33 [ERROR]: deleteSession but can not find player with session id=1347557999
+(Main) 10:20:33 [INFO]: _disconnectSession_sessionid_1347557999
+(Main) 10:20:33 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=6, errno=32, msg=Broken pipe
+(Main) 10:20:33 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:33 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:33 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:33 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:33 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:33 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:33 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:33 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:33 [INFO]: http post request:http://127.0.0.1:7980/game/api/v1/inner/users/games/reporting/list?timestamp=25598&nonce=25598&signature=395fd242dff8f4abacfebfe67c89e5ae464873ad
+(Main) 10:20:37 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:20:37 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:37 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:37 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:37 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:37 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:37 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:37 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:37 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:20:41 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:41 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:41 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:41 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:41 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:41 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:41 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:41 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:41 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:41 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:41 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:41 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:41 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:41 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:41 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:41 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:41 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:41 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:41 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:41 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:41 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:41 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:41 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:41 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:20:41 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:41 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:41 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:41 [INFO]: connect packet sent to room server, pid=12648
+(Main) 10:20:42 [WARNING]: ===runtime=== m_serverWorld::tick->World::updateEntities slow, threshold 30 ms, cost 44 ms
+(Main) 10:20:43 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=6, errno=32, msg=Broken pipe
+(Main) 10:20:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:20:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:20:43 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:20:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:20:43 [INFO]: connect packet sent to room server, pid=12648

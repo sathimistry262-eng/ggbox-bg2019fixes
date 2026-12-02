@@ -1,0 +1,4 @@
+ID	名字	模型	位置X	位置Y	位置Z	位置Yaw	类型(-1光柱 只展示无作用npc)
+id	Name	ActorName	PosX	PosY	PosZ	PosYaw	Type
+1	gui_enchantment_name	enchantment.actor	1672	86	-574	0	12
+2	gui_enchantment_name	enchantment.actor	1660	86	-562	0	12

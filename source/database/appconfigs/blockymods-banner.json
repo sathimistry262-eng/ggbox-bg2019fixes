@@ -1,0 +1,24 @@
+[
+    {
+        "id": 0,
+        "image": "http://127.0.0.1:7999/static/images/banner/type1.png",
+        "url": "",
+        "titles": {},
+        "isInside": false,
+        "isTest": false,
+        "title": "𝑊𝑒𝑙𝑐𝑜𝑚𝑒!",
+        "version": 0,
+        "isFullScreen": true
+    },
+    {
+        "id": 0,
+        "image": "http://127.0.0.1:7999/static/images/banner/type2.png",
+        "url": "",
+        "titles": {},
+        "isInside": false,
+        "isTest": false,
+        "title": "𝑊𝑒𝑙𝑐𝑜𝑚𝑒!",
+        "version": 0,
+        "isFullScreen": true
+    }
+]

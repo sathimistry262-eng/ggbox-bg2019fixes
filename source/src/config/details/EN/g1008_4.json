@@ -1,0 +1,69 @@
+{
+  "name": "Bed Wars",
+  "desc": "A PvP game with 4 players per team. Protect your bed while trying to destroy the enemy beds and defeat the other teams to win. Collect iron, gold, emeralds and diamonds to buy better gear and items that make your team stronger!",
+  "pic": "http://__HOST__/static/images/game/game-icons/g1008.png",
+  "banner": [
+    "http://__HOST__/static/images/game/game-banners/g1008.png"
+  ],
+  "bnr": "http://__HOST__/static/images/game/game-banners/g1008.png",
+  "author": {
+    "headPic": "http://__HOST__/static/images/q/sandboxol.png",
+    "isAddFriend": 0,
+    "isLast": true,
+    "isTeam": 0,
+    "nickName": "SandBoxOL",
+    "teamId": 0,
+    "userId": 0
+  },
+  "tags": [
+    "PvP",
+    "Action"
+  ],
+  "shop": 1,
+  "rank": 1,
+  "pay": 0,
+  "screenshot": [
+    {
+      "id": 24494,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.1.1554965810471.png",
+      "describe": "1. The iron forge produces resources that you and your teammates can use."
+    },
+    {
+      "id": 24495,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.2.1554965875610.png",
+      "describe": "2. Only a pickaxe, axe or shears can break enemy beds. A team without a bed cannot respawn."
+    },
+    {
+      "id": 24496,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.3.1554965930385.png",
+      "describe": "3. Buy items in the shop with iron, gold and emeralds."
+    },
+    {
+      "id": 24497,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.4.1554965976202.png",
+      "describe": "4. Spend diamonds to upgrade your gear in the shop."
+    },
+    {
+      "id": 24498,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.5.1554966135206.png",
+      "describe": "5. The Bcubes shop offers some advanced items and privileges."
+    },
+    {
+      "id": 24499,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.6.1554966179305.png",
+      "describe": "6. A sponge soaks up all the water."
+    },
+    {
+      "id": 24500,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.7.1554966220218.png",
+      "describe": "7. Obsidian can only be destroyed with diamond pickaxes."
+    },
+    {
+      "id": 24501,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.8.1554966260431.png",
+      "describe": "8. A golden apple restores HP and grants extra HP for a short time."
+    }
+  ],
+  "eng": 0,
+  "party": 1
+}

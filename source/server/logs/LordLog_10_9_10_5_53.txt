@@ -1,0 +1,1314 @@
+----------------------------------------------------------------------------------------------------
+LOG DATE: 10-09-2026 10:05:53 
+----------------------------------------------------------------------------------------------------
+(Main) 10:05:53 [DEBUG]: Loading charset encoding...
+(Main) 10:05:53 [DEBUG]: Charset encoding loaded success.
+(Main) 10:05:53 [INFO]: ArchiveFactory for archive type FileSystem registered.
+(Main) 10:05:53 [INFO]: ArchiveFactory for archive type Pak registered.
+(Main) 10:05:53 [INFO]: Creating resource group General.
+(Main) 10:05:53 [INFO]: Creating resource group Internal.
+(Main) 10:05:53 [INFO]: Added resource [./] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/LordCore/material] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/LordCore/shader] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/EditorTextures] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Actor] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/texture] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/boy] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/girl] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/gun] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/widget] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/merchant] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/zombie] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/vehicle] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1015] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1016] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1017] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1018] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1019] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1020] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1022] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1024] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1025] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1029] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1030] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1031] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1032_g1033] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1036] location of type FileSystem to resource group [General].
+(Main) 10:05:53 [INFO]: Added resource [Media/Skins/g1037_g1039] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/bag] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/bird] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/costume] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/bird_npc] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/egg] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/monster] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/display bone] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/hero costume] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/monstercoins] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/coins] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/bagpacks] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/fruit] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1041/neweggs] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Skins/g1042_g1045] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Effects] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Effects/Textures] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Effects/UI] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/GUI] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/GUI/imageset] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/GUI/imageset/chest_ui] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/GUI/UI] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Font] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Lang/Text] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Decorate] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/Blocks] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/64pixBlocks] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/colormap] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/environment] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/Items] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/misc] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/particle] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/models] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/entity] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/entity/chest] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/entity/zombie] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/throwable] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Added resource [Media/Textures/player] location of type FileSystem to resource group [General].
+(Main) 10:05:54 [INFO]: Not found engine config file [engine.json], use default engine config.
+(Main) 10:05:54 [INFO]: Thread Pool Startuped
+(Main) 10:05:54 [INFO]: Lord Engine initialised success.
+(Main) 10:05:54 [INFO]: Load GameTip EngineBaseDir: ./Media/Setting/GameTip
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1019.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1022.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1023.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1024.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1025.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1026.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1027.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1028.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1029.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1030.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1031.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/g1035.csv
+(Main) 10:05:54 [INFO]: Load EngineGameTip FilePath: ./Media/Setting/GameTip/gametip.csv
+(Main) 10:05:54 [INFO]: Load GameTip MapBaseDir: ./map/m1008_3/GameTi(Main) 10:05:54 [INFO]: Can not open  Bulletin  file ./map/m1001/dynamic/Bulletin.csv
+(Main) 10:05:54 [INFO]: Can not open Fruit  file ./map/m1001/dynamic/FruitsBlock.csv
+(Main) 10:05:54 [INFO]: EntryThread started, id: 6627
+(Main)(Main) 10:05:54 [ERROR]: Item CONFLICT 246
+(Main) 10:05:54 [ERROR]: Item CONFLICT 247
+(Main) 10:05:54 [ERROR]: Item CONFLIC(Main)(Main) 10:05:54 [INFO]: using map dir:./map/m1008_4/
+(Main) 10:05:54 [INFO]: current engine version: 10039
+(Main) 10:05:54 [INFO]: ======RoomGameConfig begin=======
+(Main) 10:05:54 [INFO]: gameId=g1008, gameName=m1008_4, gameIp=127.0.0.1, serverPort=19131, monitorAddr=127.0.0.1:9901
+(Main) 10:05:54 [INFO]: gameType=, logDir=./logs, scriptDir=./Script/g1001_g1030/BedWar/src, mapDir=./map, maxPlayers=16, mapID=g1008
+(Main) 10:05:54 [INFO]: userConfig=, propAddr=http://127.0.0.1:7980, rankAddr=http://127.0.0.1:7980
+(Main) 10:05:54 [INFO]: rewardAddr=http://127.0.0.1:7980, secret=, propAddr=http://127.0.0.1:7980, isDebug=0, isChina=0
+(Main) 10:05:54 [INFO]: testScriptDir=./Script/g1001_g1030/BedWar/sr(M(Main) 10:05:54 [INFO]: testScriptCommonDir=./Script/Commo(Main) 10:05:54 [INFO]: ======RoomGameConfig end=======
+(M(Main) 10:05:54 [INFO]: ArchiveFactory for archive type Block register(Mai(Main) 10:05:54 [DEBUG]: ScriptMain.init
+(Main) 10:05:54 [DEBUG]: [AdminCommands] ready
+(Main) 10:05:54 [INFO]: script loadded on linux!!!!!!
+(Main) 10:05:54 [INFO]: using script dir:./Script/g1001_g1030/BedWar/src
+(Main) 10:05:54 [INFO]: RoomClient construct, begin to init AsyncClient with  host=127.0.0.1, port=9901
+(Main) 10:05:54 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:05:54 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:05:54 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:05:54 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:05:54 [DEBUG]: {["updateSessionNpc"] = nil,["updateActorNpcContent"] = nil,["playCloseup"] = nil,["setEntityHealth"] = nil,["__parent0"] = "World",["setCropsBlock"] = nil,["__newindex"] = nil,["setRailCarAddSpeed"] = nil,["setRailCarFrozen"] = nil,["setRailCarRecordRoute"] = nil,["changeRailCarDirection"] = nil,["createOrDestroyHouseFromSchematic"] = nil,["fireTNT"] = nil,["addAirDrop"] = nil,["setRailCarActor"] = nil,["startRailCarRun"] = nil,["setRailCarMaxSpeed"] = nil,["__gc"] = nil,["setRailCarCurSpeed"] = nil,["fillAreaByBlockIdAndMate"] = nil,["setCreatureHome"] = nil,["setFruitsBlock"] = nil,["killCreature"] = nil,["updateBirdDress"] = nil,["__index"] = nil,["addEntityBird"] = nil,["__name"] = "ServerWorld",["updateEntityBulletin"] = nil,["addEntityBulletin"] = nil,["setCreatureTeam"] = nil,["setEntitySelected"] = nil,["addCreature"] = nil,["updateBuildNpc"] = nil,["addCreatureWithName"] = nil,["isInChangeRecord"] = nil,["setRailCarName"] = nil,["addSimpleEffect"] = nil,["setRailSpeedInfo"] = nil,["changeCreatureAttackTarget"] = nil,["setBirdDress"] = nil,["addCreatureWithPla(Main) 10:05:54 [INFO]: begin to load anvil file ./map/m1008_3/r.3.-2.mca, size 5066752
+(Main) 10:05:54 [WARNING]: initTestAttr: could not open ./user_attrs.json, skipping test attr load
+(Main) 10:05:54 [INFO]: BEHAVIAC_BUILD_CONFIG_STR is behaviac_gcc-android_3.6.39_64_ndebug_RELEASE
+(Main) 10:05:54 [INFO]: ServerTickThread started, id: 6674
+(Main) 10:05:54 [INFO]: game_status packet sent to room server status = 7
+(Main) 10:05:54 [INFO]: send game status preparing to room server
+(Main) 10:05:55 [WARNING]: ===runtime=== m_serverWorld::tick->World::updateEntities slow, threshold 30 ms, cost 159 ms
+(Main) 10:05:55 [WARNING]: ===runtime=== m_serverWorld::tick slow, threshold 60 ms, cost 159 ms
+(Main) 10:05:55 [WARNING]: ===runtime=== Server::tick slow, frame time 160 ms
+(Main) 10:05:58 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:05:58 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:05:58 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:05:58 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:05:58 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:05:58 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:05:58 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 14 ms
+(Main) 10:05:58 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:05:58 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:05:58 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:05:58 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:05:58 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:05:58 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:05:58 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 25 ms
+(Main) 10:05:58 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:05:58 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:05:58 [INFO]: vcs::Helper::S(Main) 10:06:02 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:06:02 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:02 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:06 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:06:06 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:06 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:06 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:06 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:06 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:08 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:06:08 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:08 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:08 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:08 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:08 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:13 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:06:13 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:13 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:13 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:13 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:13 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:18 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:06:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:18 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:18 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:19 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:19 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:19 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:23 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:06:23 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:23 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:23 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:23 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:23 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:24 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:24 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:24 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:24 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:24 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:24 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:24 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:24 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:24 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:24 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:24 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:24 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:24 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:28 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:06:28 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:28 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:32 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:06:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:32 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:32 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:32 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:32 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:32 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:32 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:32 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:32 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:33 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:06:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:34 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:34 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:34 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:38 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:06:38 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:38 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:38 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:38 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:38 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:38 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:38 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:38 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:38 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:38 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:38 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:38 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:38 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:38 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:38 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:38 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:38 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:38 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:38 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:38 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:38 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:38 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:38 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:38 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:06:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:39 [INFO]: roo(Main) 10:06:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:06:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:06:43 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:06:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:06:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:06:43 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:06:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:43 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:06:43 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Co(Main) 10:06:43 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:06:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:06:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:06:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:06:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:06:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:06:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9(Main) 10:06:48 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:06:48 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:06:48 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:06:48 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:06:48 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:48 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:06:49 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=12, errno=32, msg=Broken pipe
+(Main) 10:06:49 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:06:49 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:06:53 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:06:53 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:06:53 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:06:57 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:06:57 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:06:57 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:06:57 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:06:57 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:57 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:06:57 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 18 ms
+(Main) 10:06:59 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=12, errno=32, msg=Broken pipe
+(Main) 10:06:59 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:06:59 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:06:59 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:06:59 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:06:59 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:00 [INFO]: recv raknet message ID_NEW_INCOMING_CONNECTION, sessionId=2234869771
+(Main) 10:07:00 [INFO]: _createNewSession_sessionid_2234869771
+(Main) 10:07:00 [INFO]: m_gameToken____[2494a340a5079f640eed2f86e7a2280b2281490e] ====str____[2494a340a5079f640eed2f86e7a2280b2281490e]
+(Main) 10:07:00 [ERROR]: C2SPacketLogin, recv login packet but can not find user attr,deferLoginProcess, session id 2234869771, platform uid 48, name chaa
+(Main) 10:07:02 [INFO]: m_gameToken____[2494a340a5079f640eed2f86e7a2280b2281490e] ====str____[2494a340a5079f640eed2f86e7a2280b2281490e]
+(Main) 10:07:02 [ERROR]: C2SPacketLogin, no user attr from room, session id 2234869771, platform uid 48, name chaa
+(Main) 10:07:04 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=12, errno=32, msg=Broken pipe
+(Main) 10:07:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:04 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:04 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:04 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:07:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:04 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:04 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:04 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:07:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:04 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:04 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:04 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:07:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:04 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:04 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:04 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:07:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:04 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:04 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:09 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=12, errno=32, msg=Broken pipe
+(Main) 10:07:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:09 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:09 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:09 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:07:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:09 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:09 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:09 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:07:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:09 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:09 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:09 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:07:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:09 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:09 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:09 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by p(Main) 10:07:13 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:07:13 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:13 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:13 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:13 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:13 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:13 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:13 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:13 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:13 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:13 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true(Main) 10:07:14 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=12, errno=32, msg=Broken pipe
+(Main) 10:07:14 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:14 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:16 [INFO]: recv raknet message ID_CONNECTION_LOST, sessionId=2234869771
+(Main) 10:07:16 [INFO]: handleConnectEvent RaknetInstance::emDisconnect with session id=2234869771
+(Main) 10:07:16 [WARNING]: player unlogon, no need to logout
+(Main) 10:07:16 [INFO]: _disconnectSession_sessionid_2234869771
+(Main) 10:07:18 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:07:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:07:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:07:18 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:07:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:18 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:07:18 [ERROR]: vc(Main) 10:07:19 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:07:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:19 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:19 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:24 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:07:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:24 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:24 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:24 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:28 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:07:28 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:28 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:28 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:28 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:28 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:28 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:28 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:28 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:28 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:28 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:28 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:28 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:28 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:28 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:32 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:07:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:32 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:32 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:32 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:32 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:32 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:32 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:32 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:32 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:32 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:32 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:32 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:32 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:36 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:07:36 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:36 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:36 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:36 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:36 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:36 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:36 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:36 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:36 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:36 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:36 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:36 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:36 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:36 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:36 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:36 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:36 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:36 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:36 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:36 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:36 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:36 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:36 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:39 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:07:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:39 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:39 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:39 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:44 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:07:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:44 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:44 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:44 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:44 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:44 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:49 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:07:49 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:49 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:49 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:49 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:49 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:54 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:07:54 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:54 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:54 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:54 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:54 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:54 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:54 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:54 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:54 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:54 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:54 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:54 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:54 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:54 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:54 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:54 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:54 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:54 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:54 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:54 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:54 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:54 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:54 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:59 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:07:59 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:59 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:59 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:59 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:59 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:59 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:59 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:59 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:59 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:59 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:59 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:59 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:59 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:59 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:59 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:59 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:59 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:07:59 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:07:59 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:07:59 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:07:59 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:07:59 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:07:59 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:04 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:08:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:04 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:04 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:04 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:08:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:04 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:04 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:09 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:08:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:09 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:09 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:09 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:08:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:13 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:08:13 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:13 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:13 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:13 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:13 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:13 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:08:13 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:13 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:17 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:08:17 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:17 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:17 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:17 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:17 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:19 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:08:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:19 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:19 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:19 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:08:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:19 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:19 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:24 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:08:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:24 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:24 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:24 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:08:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:24 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:24 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:24 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:08:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:24 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:08:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:24 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:08:24 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:08:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:24 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 13 ms
+(Main) 10:08:28 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:08:28 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:08:28 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:08:28 [INFO]: room client connected, host=127.0.0.1, port=9(Main) 10:08:32 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:08:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:32 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:32 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:32 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:08:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:32 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:32 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:32 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:08:32 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:32 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:32 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:32 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:32 [INFO(Main) 10:08:33 [ERROR]: can not connect to room(Main) 10:08:34 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:08:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:34 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:08:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:39 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:08:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:39 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:39 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:39 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:39 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:08:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:39 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:39 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:39 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:39 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:08:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:39 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:39 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:39 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:44 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:08:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:08:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:48 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:08:48 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:48 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:52 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:08:52 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:52 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:52 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:52 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:52 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:52 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:08:52 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:52 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:52 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:52 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:52 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:54 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:08:54 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:54 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:58 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:08:58 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:58 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:58 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:58 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:58 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:58 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:08:58 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:58 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:58 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:58 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:58 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:08:59 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:08:59 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:08:59 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:08:59 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:08:59 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:08:59 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:04 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:04 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:04 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:04 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:04 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:04 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:04 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:04 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:04 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:09 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:09 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:09 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:09 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:09 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:09 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:14 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:14 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:14 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:14 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:14 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:14 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:14 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:14 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:14 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:14 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:14 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:14 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:14 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:14 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:14 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:14 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:14 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:14 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:14 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:14 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:14 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:14 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:14 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:14 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:19 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:19 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:19 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:19 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:19 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:19 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:19 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:19 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:19 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:19 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:19 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:19 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:19 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:19 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:19 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:20 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:20 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:20 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:20 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:20 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:20 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:24 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:24 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:24 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:24 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:24 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:24 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:24 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:24 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:24 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:24 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:24 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:24 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:29 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:29 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:29 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:29 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:29 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:29 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:34 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:34 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:34 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:39 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:39 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:39 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:39 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:39 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:43 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:43 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:43 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:43 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:43 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:44 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:49 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:49 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:49 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:49 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:49 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:49 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:49 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:49 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:49 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:49 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:49 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:49 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:54 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:54 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:54 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:54 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:54 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:54 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:54 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:54 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:54 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:54 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:54 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:54 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:54 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:09:54 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:54 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:54 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:54 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:54 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:09:59 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:09:59 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:09:59 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:09:59 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:09:59 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:09:59 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:04 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:10:04 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:04 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:04 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:04 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:04 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:09 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:10:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:09 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:09 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:09 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:09 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:09 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:09 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:09 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:09 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:09 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:09 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:09 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:09 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:10 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:10 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:10 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:10 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:10 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:10 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:10 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:10 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:10 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:10 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:10 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:10 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:10 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:10 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:10 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:10 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:10 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:10 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:10 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:10 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:10 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:10 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:10 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:14 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:10:14 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:14 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:18 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:10:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:18 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:18 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:18 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:18 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:18 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:18 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:18 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:18 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:18 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:18 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:18 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:18 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:18 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:18 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:18 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:18 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:18 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:18 [INFO]: connect to room succ(Main) 10:10:19 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=12, errno=32, msg=Broken pipe
+(Main) 10:10:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:19 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:19 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:19 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:19 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:19 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:19 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:19 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:19 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:19 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:19 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:19 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:20 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:20 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:20 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:20 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:20 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:20 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:20 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:20 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:20 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:20 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:20 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:20 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:20 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:20 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:20 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:20 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:20 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:20 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:20 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:20 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:20 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:20 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:20 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:20 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:20 [INFO]: connect packet sent to room server, pid=6611
+(Main) (Main) 10:10:24 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=6, errno=32, msg=Broken pipe
+(Main) 10:10:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:10:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:10:24 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:10:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:24 [INFO]: connect packet sent to room server, pid=6604
+(Main) 10:10:24 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:10:24 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:10:24 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:10:24 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:10:24 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:24 [INFO]: connect packet sent to room server, pid=6604
+(Main) 10:10:24 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by pee(Main) 10:10:29 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:10:29 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:29 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:29 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:29 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:29 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:29 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:29 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:29 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:29 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:29 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:29 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:29 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:29 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:29 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:29 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:29 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:29 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:30 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:30 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:30 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:30 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:30 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:30 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:34 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:10:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:34 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:34 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:34 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:34 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:34 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:34 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:34 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:39 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:10:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:39 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:39 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:39 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:39 [ERROR]: vcs::Helper::Socket::read fail, fd=7, errno=104, msg=Connection reset by peer
+(Main) 10:10:39 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:39 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:39 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:39 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:39 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:39 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 10 ms
+(Main) 10:10:44 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:10:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+(Main) 10:10:44 [INFO]: room client connected, host=127.0.0.1, port=9903
+(Main) 10:10:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:44 [INFO]: connect packet sent to room server, pid=6627
+(Main) 10:10:49 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=7, errno=32, msg=Broken pipe
+(Main) 10:10:49 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9903
+(Main) 10:10:49 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=7
+:10:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:44 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:44 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:44 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:44 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:44 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:44 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:44 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:45 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:45 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:45 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:45 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:45 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:45 [ERROR]: vcs::Helper::Socket::read fail, fd=12, errno=104, msg=Connection reset by peer
+(Main) 10:10:45 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:45 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+(Main) 10:10:45 [INFO]: room client connected, host=127.0.0.1, port=9901
+(Main) 10:10:45 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:45 [INFO]: connect packet sent to room server, pid=6611
+(Main) 10:10:49 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=12, errno=32, msg=Broken pipe
+(Main) 10:10:49 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9901
+(Main) 10:10:49 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=12
+d=5, errno=104, msg=Connection reset by peer
+(Main) 10:10:44 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:10:44 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:10:44 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 10 ms
+(Main) 10:10:48 [ERROR]: can not connect to room server, has tried 3 seconds
+(Main) 10:10:48 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:10:48 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:48 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:10:48 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:10:48 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:10:48 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:48 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:10:48 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 10 ms
+(Main) 10:10:48 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:10:48 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:10:48 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:48 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:10:48 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 10 ms
+(Main) 10:10:48 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:10:48 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:10:48 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:48 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:10:48 [WARNING]: ===runtime=== m_roomManager::tick slow, threshold 10 ms, cost 19 ms
+(Main) 10:10:48 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:10:48 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:10:48 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:10:48 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:48 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:10:49 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=5, errno=32, msg=Broken pipe
+(Main) 10:10:49 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:10:49 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+(Main) 10:10:49 [INFO]: room client connected, host=127.0.0.1, port=9902
+(Main) 10:10:49 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:49 [INFO]: connect packet sent to room server, pid=6621
+(Main) 10:10:49 [ERROR]: vcs::Helper::Socket::read fail, fd=5, errno=104, msg=Connection reset by peer
+(Main) 10:10:49 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9902
+(Main) 10:10:49 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=5
+nection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:10:45 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:10:45 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:10:45 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:45 [INFO]: connect packet sent to room server, pid=6604
+(Main) 10:10:45 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:10:45 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:10:45 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:10:45 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:10:45 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:45 [INFO]: connect packet sent to room server, pid=6604
+(Main) 10:10:45 [ERROR]: vcs::Helper::Socket::read fail, fd=6, errno=104, msg=Connection reset by peer
+(Main) 10:10:45 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:10:45 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6
+(Main) 10:10:45 [INFO]: room client connected, host=127.0.0.1, port=9900
+(Main) 10:10:45 [INFO]: connect to room succ and begin to send connect packet, m_isFirstConnect:true
+(Main) 10:10:45 [INFO]: connect packet sent to room server, pid=6604
+(Main) 10:10:49 [ERROR]: vcs::Helper::Socket::write fail, m_socketFd=6, errno=32, msg=Broken pipe
+(Main) 10:10:49 [ERROR]: connection lost, try to reconnect, host=127.0.0.1, port=9900
+(Main) 10:10:49 [INFO]: vcs::Helper::Socket::connect start, m_socketFd=6

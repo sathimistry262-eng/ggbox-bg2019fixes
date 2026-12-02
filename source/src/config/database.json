@@ -1,0 +1,18 @@
+{
+    "localPath": "database",
+    "storage": "database/files",
+    "mariadb": {
+        "host": "127.0.0.1",
+        "port": 3306,
+        "user": "root",
+        "password": "123456",
+        "database": "bmfdb",
+        "connectionLimit": 30
+    },
+    "redis": {
+        "socket": {
+            "host": "127.0.0.1",
+            "port": 6379
+        }
+    }
+}

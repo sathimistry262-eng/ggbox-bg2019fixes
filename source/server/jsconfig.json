@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "baseUrl": "./",
+        "paths": {
+            "@common/*": ["src/common/*"],
+            "@config/*": ["src/config/*.json"],
+            "@user-service/*": ["src/services/*"],
+            "@responses/*": ["src/common/responses.js"],
+            "@respTemplate/*": ["src/respTemplate/*"]
+        }
+    }
+}

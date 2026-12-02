@@ -1,0 +1,15 @@
+{
+"name": "Null Game",
+"desc": "Game Not Released Or Description Is Not Configured",
+"pic": "http://__HOST__/static/images/q/unknown.png",
+"banner": ["http://__HOST__/static/images/q/unknown.png"],
+"bnr": "http://__HOST__/static/images/q/unknown.png",
+"author": {"headPic":"http://__HOST__/static/images/q/unknown.png","isAddFriend":0,"isLast":true,"isTeam":0,"nickName":"unknown","teamId":0,"userId":0},
+"tags": ["unknown"],
+"shop": 0,
+"rank": 0,
+"pay": 0,
+"screenshot": [{"id": 0, "picUrl": "http://__HOST__/static/images/q/unknown.png", "describe": "Null"}],
+"eng": 0,
+"party": 0
+}

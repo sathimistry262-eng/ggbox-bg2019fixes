@@ -1,0 +1,54 @@
+{
+  "name": "Jail Break",
+  "desc": "In this city you can play as a police officer or a prisoner.\n\nPolice: do not attack PRISONERS or you will be thrown in jail. Wanted criminals are on the loose - track them down and arrest them for a reward.\n\nPrisoners: collect books to earn keys and shovels that you can use to escape from prison. Then rob whatever you like!",
+  "pic": "http://__HOST__/static/images/game/game-icons/g1014.png",
+  "banner": [
+    "http://__HOST__/static/images/game/game-banners/g1014.png"
+  ],
+  "bnr": "http://__HOST__/static/images/game/game-banners/g1014.png",
+  "author": {
+    "headPic": "http://__HOST__/static/images/q/sandboxol.png",
+    "isAddFriend": 0,
+    "isLast": true,
+    "isTeam": 0,
+    "nickName": "SandBoxOL",
+    "teamId": 0,
+    "userId": 0
+  },
+  "tags": [
+    "Role Play",
+    "Action"
+  ],
+  "shop": 1,
+  "rank": 1,
+  "pay": 0,
+  "screenshot": [
+    {
+      "id": 24184,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1014.1.1552469447847.png",
+      "describe": "1. The prison escape has changed: wait in the tower in the corner of the prison until the ground turns to sand, then use a shovel to dig a tunnel."
+    },
+    {
+      "id": 24195,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1014.2.1552469511876.png",
+      "describe": "2. The minimap in the top right corner shows your current location."
+    },
+    {
+      "id": 24204,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1014.3.1552469541690.png",
+      "describe": "3. Police and Criminal rankings were added. You can check them at the black market, the police station or the church."
+    },
+    {
+      "id": 24210,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1014.4.1552469571358.png",
+      "describe": "4. The personal safe temporarily stores your items, such as unused weapons, gear and gems."
+    },
+    {
+      "id": 24223,
+      "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1014.5.1552469596382.png",
+      "describe": "5. Players can buy diamond gear directly from the merchant at the INN."
+    }
+  ],
+  "eng": 0,
+  "party": 1
+}

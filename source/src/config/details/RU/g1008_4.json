@@ -1,0 +1,15 @@
+{
+"name": "Bed Wars",
+"desc": "Это PVP игра, по 4 игрока в каждой команде. Игроки должны защитить свою кровать, в то же время стараться уничтожить кровать противноков и победить их, чтобы выиграть. Собирайте железные и золотые слитки, изумруды и алмазы, чтобы купить лучшее снаряжение и реквизиты, которые сделают вашу команду сильнее!",
+"pic": "http://__HOST__/static/images/game/game-icons/g1008.png",
+"banner": ["http://__HOST__/static/images/game/game-banners/g1008.png"],
+"bnr": "",
+"author": {"headPic":"http://__HOST__/static/images/q/sandboxol.png","isAddFriend":0,"isLast":true,"isTeam":0,"nickName":"SandBoxOL","teamId":0,"userId":0},
+"tags": ["PvP", "Экшен"],
+"shop": 1,
+"rank": 1,
+"pay": 0,
+"screenshot": [{"id": 24494, "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.1.1554965810471.png","describe": "1. Железная кузница может производить ресурсы, которые вы и ваш партнер по команде можете использовать."},{"id": 24495, "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.2.1554965875610.png","describe": "2. Только кирка, топор и ножницы могут разрушить кровати врагов. Команда без кровати не может возродиться."},{"id": 24496, "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.3.1554965930385.png","describe": "3. В магазине можно купить реквизиты серебряными, золотыми слитками и изумрудами." },{"id": 24497,"picUrl":"http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.4.1554965976202.png","describe": "4. На обновление снаряжения в магазине нужно потратить бриллианты."},{"id": 24498,"picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.5.1554966135206.png","describe": "5. В магазине Bcubes есть несколько продвинутых реквизитов и привилегий."},{"id": 24499, "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.6.1554966179305.png","describe": "6. Губка может впитывать всю воду." },{"id": 24500, "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.7.1554966220218.png","describe": "7. Обсидиан может быть уничтожен только алмазными кирками."},{"id": 24501, "picUrl": "http://127.0.0.1:7999/static/sandboxol/sandbox/games/images/g1008.8.1554966260431.png","describe": "8. Золотое яблоко позволяет вам восстановить HP и получить дополнительное HP только на некоторое время."}],
+"eng": 0,
+"party": 1
+}
